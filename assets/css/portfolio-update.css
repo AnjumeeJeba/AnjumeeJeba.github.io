@@ -1,0 +1,116 @@
+/* Content refresh: retain the original dark and teal palette. */
+
+.portfolio-section {
+    display: block;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+    width: 100%;
+}
+
+.portfolio-panel {
+    background: #222;
+    color: #f1f1f1;
+    padding: 1.6rem;
+    border-radius: 4px;
+    border-left: 3px solid var(--base-color);
+}
+
+.portfolio-panel h4 {
+    color: var(--base-color);
+    font-size: 1.2rem;
+    line-height: 1.35;
+}
+
+.panel-meta {
+    color: #b9c9cc;
+    font-size: .95rem;
+}
+
+.portfolio-panel ul {
+    padding-left: 1.2rem;
+    margin-bottom: 0;
+}
+
+.portfolio-panel li + li {
+    margin-top: .5rem;
+}
+
+.interest-tag {
+    display: inline-block;
+    margin: 4px;
+    padding: 7px 12px;
+    color: #fff;
+    border: 1px solid var(--base-color);
+    border-radius: 4px;
+}
+
+.hero-summary {
+    color: #fff;
+    font-size: 1rem;
+    padding: 0 1rem;
+}
+
+.project-card {
+    gap: 1rem;
+    align-items: stretch;
+}
+
+.project-card > a {
+    flex: 1 1 270px;
+    max-width: 340px;
+    margin: 0;
+    min-height: 180px;
+}
+
+.project-card h3 {
+    font-size: 1.25rem;
+    line-height: 1.35;
+}
+
+.legacy-projects {
+    margin-top: 1rem;
+}
+
+#mainNav .container {
+    column-gap: 1rem;
+    row-gap: 0;
+}
+
+#mainNav .nav-link {
+    font-size: .85rem;
+    padding-left: .55rem;
+    padding-right: .55rem;
+}
+
+#mainNav .nav-item {
+    padding-left: 0;
+}
+
+section {
+    scroll-margin-top: 85px;
+}
+
+@media (max-width: 767px) {
+
+    .portfolio-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .portfolio-panel {
+        padding: 1.2rem;
+    }
+
+    .project-card > a {
+        max-width: 100%;
+    }
+
+    .hero-summary {
+        font-size: .9rem;
+    }
+}
