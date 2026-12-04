@@ -114,22 +114,52 @@ section {
         font-size: .9rem;
     }
 }
-/* Resume button styling */
-.resume-btn {
+/*------/ Button /------*/
+
+.button {
     display: inline-block;
-    background: transparent;
-    color: #35d4c7;
-    border: 2px solid #35d4c7;
-    padding: 12px 25px;
-    border-radius: 5px;
-    font-size: 16px;
-    font-weight: 500;
-    text-decoration: none;
-    transition: all 0.3s ease;
+    padding: 0.3rem 0.6rem;
+    text-align: center;
+    vertical-align: middle;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    font-size: 1rem;
+    border-radius: 0.3rem;
+    border: 1px solid transparent;
+    transition: all 500ms ease;
+    cursor: pointer;
 }
 
-.resume-btn:hover {
-    background: #35d4c7;
-    color: #111111;
-    text-decoration: none;
+.button:focus {
+    outline: 0;
+}
+
+.button:hover {
+    background-color: #0062d3;
+    color: #fff;
+    transition: all 500ms ease;
+}
+
+.button-a {
+    background-color: var(--base-color);
+    color: #fff;
+    border-color: #cde1f8;
+}
+
+.button-big {
+    padding: 0.9rem 2.3rem;
+    font-size: 1.2rem;
+}
+
+.button-rouded {
+    border-radius: 5rem;
+}
+
+.btn-lg {
+    padding: 0.5rem 1rem;
+    font-size: 1.25rem;
+    line-height: 1.5;
+    border-radius: 0.3rem;
 }
